@@ -1,10 +1,428 @@
 {
-  "fetchedAt": "2026-11-29T17:05:29.752913+00:00",
+  "fetchedAt": "2026-11-30T21:19:34.986980+00:00",
   "source": "public.cdpehs.com (NC state Environmental Health)",
   "jurisdiction": "us-nc-mecklenburg",
   "description": "Restaurant inspections from Mecklenburg County, NC.",
-  "count": 2972,
+  "count": 2973,
   "restaurants": [
+    {
+      "id": "us-mck-2060019311",
+      "name": "ADAMS MART #4",
+      "address": "11924 Elm Ln, Charlotte, NC 28277",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-11-30",
+        "score": 93.0,
+        "grade": "A",
+        "gradeDate": "2026-11-30",
+        "violations": []
+      },
+      "latitude": 35.0476721,
+      "longitude": -80.8163748,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060018503",
+      "name": "AMERICAN DELI #3",
+      "address": "5401 South Bv\u00a0Suite B, Charlotte, NC 28217",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-11-30",
+        "score": 99.0,
+        "grade": "A",
+        "gradeDate": "2026-11-30",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060017102",
+      "name": "AZTECA MEXICAN RESTAURANT",
+      "address": "116 E Woodlawn Rd, Charlotte, NC 28217",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-11-30",
+        "score": 99.0,
+        "grade": "A",
+        "gradeDate": "2026-11-30",
+        "violations": []
+      },
+      "latitude": 35.1784096,
+      "longitude": -80.8829224,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060019440",
+      "name": "BAPS TEMPLE",
+      "address": "4100 Margaret Wallace Rd, Matthews, NC 28105",
+      "city": "Matthews",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-11-30",
+        "score": 99.5,
+        "grade": "A",
+        "gradeDate": "2026-11-30",
+        "violations": []
+      },
+      "latitude": 35.1664962,
+      "longitude": -80.7109041,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060019111",
+      "name": "CAVA",
+      "address": "8936 J M Keynes Dr\u00a0Suite 200, Charlotte, NC 28262",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-11-30",
+        "score": 97.5,
+        "grade": "A",
+        "gradeDate": "2026-11-30",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060016660",
+      "name": "COOK OUT #68",
+      "address": "1815 Sardis Rd N, Charlotte, NC 28270",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-11-30",
+        "score": 98.0,
+        "grade": "A",
+        "gradeDate": "2026-11-30",
+        "violations": []
+      },
+      "latitude": 35.1407557,
+      "longitude": -80.7355944,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600110234",
+      "name": "COSTA DEL SOL",
+      "address": "8045 South Bv, Charlotte, NC 28273",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-11-30",
+        "score": 96.0,
+        "grade": "A",
+        "gradeDate": "2026-11-30",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600110904",
+      "name": "ELEMENT CHARLOTTE UPTOWN",
+      "address": "650 S Caldwell St, Charlotte, NC 28202",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-11-30",
+        "score": 94.0,
+        "grade": "A",
+        "gradeDate": "2026-11-30",
+        "violations": []
+      },
+      "latitude": 35.2219339,
+      "longitude": -80.8416706,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060015858",
+      "name": "HUNAN PARK RESTAURANT",
+      "address": "5818 Highland Shoppes Dr\u00a0Suite C8, Charlotte, NC 28269",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-11-30",
+        "score": 98.0,
+        "grade": "A",
+        "gradeDate": "2026-11-30",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600111712",
+      "name": "IGNITE MEDICAL RESORTS SOUTH CHARLOTTE",
+      "address": "5151 Sardis Rd, Charlotte, NC 28270",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-11-30",
+        "score": 99.0,
+        "grade": "A",
+        "gradeDate": "2026-11-30",
+        "violations": []
+      },
+      "latitude": 35.1589765,
+      "longitude": -80.7920438,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060017267",
+      "name": "JET'S PIZZA",
+      "address": "920 Park Center Dr, Matthews, NC 28105",
+      "city": "Matthews",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-11-30",
+        "score": 99.0,
+        "grade": "A",
+        "gradeDate": "2026-11-30",
+        "violations": []
+      },
+      "latitude": 35.1198307,
+      "longitude": -80.7198461,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600110844",
+      "name": "K POT KOREAN BBQ & HOT POT",
+      "address": "8652 Pineville-Matthews Rd, Pineville, NC 28226",
+      "city": "Pineville",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-11-30",
+        "score": 99.0,
+        "grade": "A",
+        "gradeDate": "2026-11-30",
+        "violations": []
+      },
+      "latitude": 35.0883466,
+      "longitude": -80.8660839,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060015668",
+      "name": "LEMPIRA RESTAURANT",
+      "address": "5906 South Bv, Charlotte, NC 28217",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-11-30",
+        "score": 94.5,
+        "grade": "A",
+        "gradeDate": "2026-11-30",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060016412",
+      "name": "MAC`S SPEED SHOP",
+      "address": "2414 Sandy Porter Rd, Charlotte, NC 28273",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-11-30",
+        "score": 96.0,
+        "grade": "A",
+        "gradeDate": "2026-11-30",
+        "violations": []
+      },
+      "latitude": 35.1358986,
+      "longitude": -80.9401711,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600111782",
+      "name": "MCDONALDS #10943",
+      "address": "9607 E Independence Bv, Matthews, NC 28105",
+      "city": "Matthews",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-11-30",
+        "score": 98.0,
+        "grade": "A",
+        "gradeDate": "2026-11-30",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600111214",
+      "name": "NAZOS TURKISH KITCHEN",
+      "address": "8318 Pineville-Matthews Rd\u00a0Ste 710, Pineville, NC 28226",
+      "city": "Pineville",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-11-30",
+        "score": 95.5,
+        "grade": "A",
+        "gradeDate": "2026-11-30",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060019494",
+      "name": "RHINO MARKET & DELI",
+      "address": "2320 N Davidson St, Charlotte, NC 28205",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-11-30",
+        "score": 94.0,
+        "grade": "A",
+        "gradeDate": "2026-11-30",
+        "violations": []
+      },
+      "latitude": 35.240454,
+      "longitude": -80.8132131,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060013433",
+      "name": "STARBUCKS #8288",
+      "address": "1401 East Bv, Charlotte, NC 28203",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-11-30",
+        "score": 99.5,
+        "grade": "A",
+        "gradeDate": "2026-11-30",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060019631",
+      "name": "TACO MAMA DILWORTH",
+      "address": "2452 Park Rd\u00a0Suite C, Charlotte, NC 28203",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-11-30",
+        "score": 97.0,
+        "grade": "A",
+        "gradeDate": "2026-11-30",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600111307",
+      "name": "TELA 504 RESTAURANT",
+      "address": "7631 Sharon Lakes Rd Ste A, Charlotte, NC 28210",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-11-30",
+        "score": 97.0,
+        "grade": "A",
+        "gradeDate": "2026-11-30",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060015732",
+      "name": "TONY`S PIZZA",
+      "address": "1530 Overland Park Ln\u00a0Ste 1-108, Charlotte, NC 28262",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-11-30",
+        "score": 99.0,
+        "grade": "A",
+        "gradeDate": "2026-11-30",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060019519",
+      "name": "TROPICAL SMOOTHIE CAFE",
+      "address": "601 S Kings Dr\u00a0Ste E, Charlotte, NC 28204",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-11-30",
+        "score": 98.0,
+        "grade": "A",
+        "gradeDate": "2026-11-30",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
     {
       "id": "us-mck-2060014152",
       "name": "CABO FISH TACO",
@@ -339,6 +757,25 @@
       "latestInspection": {
         "inspectionDate": "2026-11-24",
         "score": 98.5,
+        "grade": "A",
+        "gradeDate": "2026-11-24",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060017911",
+      "name": "CHICKEN KING #16",
+      "address": "7016 E W T Harris Bv, Charlotte, NC 28215",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-11-24",
+        "score": 99.0,
         "grade": "A",
         "gradeDate": "2026-11-24",
         "violations": []
@@ -29836,25 +30273,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060017102",
-      "name": "AZTECA MEXICAN RESTAURANT",
-      "address": "116 E Woodlawn Rd, Charlotte, NC 28217",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-09-01",
-        "score": 98.5,
-        "grade": "A",
-        "gradeDate": "2026-09-01",
-        "violations": []
-      },
-      "latitude": 35.1784096,
-      "longitude": -80.8829224,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060019368",
       "name": "BOJANGLES #2022 PROVIDENCE FARMS",
       "address": "6308 Providence Farm Ln, Charlotte, NC 28277",
@@ -34852,25 +35270,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600111712",
-      "name": "IGNITE MEDICAL RESORTS SOUTH CHARLOTTE",
-      "address": "5151 Sardis Rd, Charlotte, NC 28270",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-18",
-        "score": 98.5,
-        "grade": "A",
-        "gradeDate": "2026-08-18",
-        "violations": []
-      },
-      "latitude": 35.1589765,
-      "longitude": -80.7920438,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060017386",
       "name": "JET'S PIZZA",
       "address": "14316 Reese Bv, Huntersville, NC 28078",
@@ -35172,25 +35571,6 @@
       },
       "latitude": 35.1343489,
       "longitude": -80.7873644,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-2060019111",
-      "name": "CAVA",
-      "address": "8936 J M Keynes Dr\u00a0Suite 200, Charlotte, NC 28262",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-17",
-        "score": 96.0,
-        "grade": "A",
-        "gradeDate": "2026-08-17",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
       "officialUrl": null
     },
     {
@@ -35913,25 +36293,6 @@
       },
       "latitude": 35.1760014,
       "longitude": -80.6538405,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-2060019631",
-      "name": "TACO MAMA DILWORTH",
-      "address": "2452 Park Rd\u00a0Suite C, Charlotte, NC 28203",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-14",
-        "score": 98.5,
-        "grade": "A",
-        "gradeDate": "2026-08-14",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
       "officialUrl": null
     },
     {
@@ -38880,25 +39241,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060019331",
-      "name": "FIREHOUSE SUBS",
-      "address": "9335 Center Lake Dr, Charlotte, NC 28216",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-05",
-        "score": 98.5,
-        "grade": "A",
-        "gradeDate": "2026-08-05",
-        "violations": []
-      },
-      "latitude": 35.3495382,
-      "longitude": -80.8549097,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060019333",
       "name": "FIREHOUSE SUBS",
       "address": "9826 Gilead Rd\u00a0C102, Huntersville, NC 28078",
@@ -38915,6 +39257,25 @@
       },
       "latitude": null,
       "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060019331",
+      "name": "FIREHOUSE SUBS",
+      "address": "9335 Center Lake Dr, Charlotte, NC 28216",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-08-05",
+        "score": 98.5,
+        "grade": "A",
+        "gradeDate": "2026-08-05",
+        "violations": []
+      },
+      "latitude": 35.3495382,
+      "longitude": -80.8549097,
       "officialUrl": null
     },
     {
@@ -41138,25 +41499,6 @@
       },
       "latitude": null,
       "longitude": null,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-2060019311",
-      "name": "ADAMS MART #4",
-      "address": "11924 Elm Ln, Charlotte, NC 28277",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-07-28",
-        "score": 96.5,
-        "grade": "A",
-        "gradeDate": "2026-07-28",
-        "violations": []
-      },
-      "latitude": 35.0476721,
-      "longitude": -80.8163748,
       "officialUrl": null
     },
     {
@@ -44200,25 +44542,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060015732",
-      "name": "TONY`S PIZZA",
-      "address": "1530 Overland Park Ln\u00a0Ste 1-108, Charlotte, NC 28262",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-07-20",
-        "score": 96.0,
-        "grade": "A",
-        "gradeDate": "2026-07-20",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060016367",
       "name": "WING KING CAFE",
       "address": "13209 Carowinds Bv\u00a0Suite B, Charlotte, NC 28273",
@@ -46594,25 +46917,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060015858",
-      "name": "HUNAN PARK RESTAURANT",
-      "address": "5818 Highland Shoppes Dr\u00a0Suite C8, Charlotte, NC 28269",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-07-10",
-        "score": 99.0,
-        "grade": "A",
-        "gradeDate": "2026-07-10",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-20600110701",
       "name": "ILIOS CRAFTED GREEK STONECREST",
       "address": "7926 Rea Rd\u00a0Ste E, Charlotte, NC 28277",
@@ -46743,25 +47047,6 @@
       },
       "latitude": null,
       "longitude": null,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-2060019494",
-      "name": "RHINO MARKET & DELI",
-      "address": "2320 N Davidson St, Charlotte, NC 28205",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-07-10",
-        "score": 95.0,
-        "grade": "A",
-        "gradeDate": "2026-07-10",
-        "violations": []
-      },
-      "latitude": 35.240454,
-      "longitude": -80.8132131,
       "officialUrl": null
     },
     {
@@ -48836,25 +49121,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060016660",
-      "name": "COOK OUT #68",
-      "address": "1815 Sardis Rd N, Charlotte, NC 28270",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-07-01",
-        "score": 96.5,
-        "grade": "A",
-        "gradeDate": "2026-07-01",
-        "violations": []
-      },
-      "latitude": 35.1407557,
-      "longitude": -80.7355944,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060017485",
       "name": "DUNKIN DONUTS-BASKIN ROBBINS",
       "address": "2037 W Sugar Creek Rd, Charlotte, NC 28262",
@@ -49653,25 +49919,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600110844",
-      "name": "K POT KOREAN BBQ & HOT POT",
-      "address": "8652 Pineville-Matthews Rd, Pineville, NC 28226",
-      "city": "Pineville",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-06-25",
-        "score": 97.5,
-        "grade": "A",
-        "gradeDate": "2026-06-25",
-        "violations": []
-      },
-      "latitude": 35.0883466,
-      "longitude": -80.8660839,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060018063",
       "name": "KOKOMO'S COFFEEHOUSE",
       "address": "100 Beatties Ford Rd, Charlotte, NC 28216",
@@ -49688,25 +49935,6 @@
       },
       "latitude": 35.2437948,
       "longitude": -80.8554323,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-20600111214",
-      "name": "NAZOS TURKISH KITCHEN",
-      "address": "8318 Pineville-Matthews Rd\u00a0Ste 710, Pineville, NC 28226",
-      "city": "Pineville",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-06-25",
-        "score": 92.0,
-        "grade": "A",
-        "gradeDate": "2026-06-25",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
       "officialUrl": null
     },
     {
@@ -50869,25 +51097,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060017911",
-      "name": "CHICKEN KING #16",
-      "address": "7016 E W T Harris Bv, Charlotte, NC 28215",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-06-11",
-        "score": 96.5,
-        "grade": "A",
-        "gradeDate": "2026-06-11",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-20600110960",
       "name": "JASMINE GRILL",
       "address": "10601 Centrum Py, Pineville, NC 28134",
@@ -51667,25 +51876,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060016412",
-      "name": "MAC`S SPEED SHOP",
-      "address": "2414 Sandy Porter Rd, Charlotte, NC 28273",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-06-01",
-        "score": 96.0,
-        "grade": "A",
-        "gradeDate": "2026-06-01",
-        "violations": []
-      },
-      "latitude": 35.1358986,
-      "longitude": -80.9401711,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-20600110507",
       "name": "COURTYARD MARRIOTT",
       "address": "2700 Little Rock Rd, Charlotte, NC 28214",
@@ -51854,25 +52044,6 @@
       },
       "latitude": 35.1486863,
       "longitude": -80.8399571,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-2060017267",
-      "name": "JET'S PIZZA",
-      "address": "920 Park Center Dr, Matthews, NC 28105",
-      "city": "Matthews",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-05-27",
-        "score": 99.5,
-        "grade": "A",
-        "gradeDate": "2026-05-27",
-        "violations": []
-      },
-      "latitude": 35.1198307,
-      "longitude": -80.7198461,
       "officialUrl": null
     },
     {
@@ -52940,25 +53111,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060019440",
-      "name": "BAPS TEMPLE",
-      "address": "4100 Margaret Wallace Rd, Matthews, NC 28105",
-      "city": "Matthews",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-05-05",
-        "score": 99.5,
-        "grade": "A",
-        "gradeDate": "2026-05-05",
-        "violations": []
-      },
-      "latitude": 35.1664962,
-      "longitude": -80.7109041,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060017961",
       "name": "HOMEWOOD SUITES",
       "address": "12030 Copper Wy, Charlotte, NC 28277",
@@ -53222,25 +53374,6 @@
       },
       "latitude": null,
       "longitude": null,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-20600110904",
-      "name": "ELEMENT CHARLOTTE UPTOWN",
-      "address": "650 S Caldwell St, Charlotte, NC 28202",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-04-23",
-        "score": 96.0,
-        "grade": "A",
-        "gradeDate": "2026-04-23",
-        "violations": []
-      },
-      "latitude": 35.2219339,
-      "longitude": -80.8416706,
       "officialUrl": null
     },
     {
@@ -54023,25 +54156,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600111307",
-      "name": "TELA 504 RESTAURANT",
-      "address": "7631 Sharon Lakes Rd Ste A, Charlotte, NC 28210",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-03-30",
-        "score": 97.5,
-        "grade": "A",
-        "gradeDate": "2026-03-30",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060012292",
       "name": "BURGER KING #8883",
       "address": "7615 Nations Ford Rd, Charlotte, NC 28217",
@@ -54213,25 +54327,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060015668",
-      "name": "LEMPIRA RESTAURANT",
-      "address": "5906 South Bv, Charlotte, NC 28217",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-03-23",
-        "score": 94.5,
-        "grade": "A",
-        "gradeDate": "2026-03-23",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-20600111478",
       "name": "PRIMEFISH CELLAR",
       "address": "2921 Providence Rd\u00a0Ste 101, Charlotte, NC 28211",
@@ -54263,25 +54358,6 @@
         "score": 98.0,
         "grade": "A",
         "gradeDate": "2026-03-23",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-20600110234",
-      "name": "COSTA DEL SOL",
-      "address": "8045 South Bv, Charlotte, NC 28273",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-03-20",
-        "score": 97.0,
-        "grade": "A",
-        "gradeDate": "2026-03-20",
         "violations": []
       },
       "latitude": null,
@@ -54498,25 +54574,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060013433",
-      "name": "STARBUCKS #8288",
-      "address": "1401 East Bv, Charlotte, NC 28203",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-03-13",
-        "score": 100.0,
-        "grade": "A",
-        "gradeDate": "2026-03-13",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-20600111479",
       "name": "COCO EXPRESS",
       "address": "3216 South Bv\u00a0Ste 102, Charlotte, NC 28209",
@@ -54662,25 +54719,6 @@
         "score": 100.0,
         "grade": "A",
         "gradeDate": "2026-03-04",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-2060018503",
-      "name": "AMERICAN DELI #3",
-      "address": "5401 South Bv\u00a0Suite B, Charlotte, NC 28217",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-03-02",
-        "score": 99.0,
-        "grade": "A",
-        "gradeDate": "2026-03-02",
         "violations": []
       },
       "latitude": null,
@@ -55236,25 +55274,6 @@
       },
       "latitude": 35.2105706,
       "longitude": -80.8580065,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-2060019519",
-      "name": "TROPICAL SMOOTHIE CAFE",
-      "address": "601 S Kings Dr\u00a0Ste E, Charlotte, NC 28204",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-01-15",
-        "score": 91.0,
-        "grade": "A",
-        "gradeDate": "2026-01-15",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
       "officialUrl": null
     },
     {
@@ -56474,5 +56493,5 @@
       "officialUrl": null
     }
   ],
-  "geocodedAt": "2026-11-29T17:05:35.138316+00:00"
+  "geocodedAt": "2026-11-30T21:19:42.901139+00:00"
 }
