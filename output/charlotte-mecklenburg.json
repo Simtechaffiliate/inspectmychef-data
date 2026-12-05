@@ -1,10 +1,67 @@
 {
-  "fetchedAt": "2026-12-04T17:02:19.196121+00:00",
+  "fetchedAt": "2026-12-05T17:13:25.620895+00:00",
   "source": "public.cdpehs.com (NC state Environmental Health)",
   "jurisdiction": "us-nc-mecklenburg",
   "description": "Restaurant inspections from Mecklenburg County, NC.",
   "count": 2973,
   "restaurants": [
+    {
+      "id": "us-mck-2060016985",
+      "name": "ALL AMERICAN PUB",
+      "address": "200 E Bland St, Charlotte, NC 28203",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-04",
+        "score": 99.0,
+        "grade": "A",
+        "gradeDate": "2026-12-04",
+        "violations": []
+      },
+      "latitude": 35.2167443,
+      "longitude": -80.8542917,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060017990",
+      "name": "AMERICAN DELI",
+      "address": "3210 Wilkinson Bv\u00a0Suite B3, Charlotte, NC 28208",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-04",
+        "score": 96.0,
+        "grade": "A",
+        "gradeDate": "2026-12-04",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060017503",
+      "name": "CHAR BAR NO. 7",
+      "address": "3118 Fincher Farm Rd, Matthews, NC 28105",
+      "city": "Matthews",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-04",
+        "score": 92.5,
+        "grade": "A",
+        "gradeDate": "2026-12-04",
+        "violations": []
+      },
+      "latitude": 35.0817589,
+      "longitude": -80.7292511,
+      "officialUrl": null
+    },
     {
       "id": "us-mck-2060019650",
       "name": "CHICKEN SALAD CHICK #0147",
@@ -41,6 +98,25 @@
       },
       "latitude": 35.1611397,
       "longitude": -80.8848848,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600110515",
+      "name": "CRISPY BANH MI #4",
+      "address": "14825 Ballantyne Village Wy\u00a0Ste 175, Charlotte, NC 28277",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-04",
+        "score": 97.5,
+        "grade": "A",
+        "gradeDate": "2026-12-04",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
       "officialUrl": null
     },
     {
@@ -82,6 +158,101 @@
       "officialUrl": null
     },
     {
+      "id": "us-mck-20600111669",
+      "name": "LA VECINA",
+      "address": "1306 Central Ave, Charlotte, NC 28205",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-04",
+        "score": 99.5,
+        "grade": "A",
+        "gradeDate": "2026-12-04",
+        "violations": []
+      },
+      "latitude": 35.2206879,
+      "longitude": -80.8165686,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060018957",
+      "name": "LEROY FOX II",
+      "address": "1616 Camden Rd\u00a0Unit 150, Charlotte, NC 28203",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-04",
+        "score": 96.0,
+        "grade": "A",
+        "gradeDate": "2026-12-04",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600110126",
+      "name": "MCDONALDS #33024 CARMEL COMMONS",
+      "address": "7721 Pineville-Matthews Rd, Charlotte, NC 28226",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-04",
+        "score": 98.5,
+        "grade": "A",
+        "gradeDate": "2026-12-04",
+        "violations": []
+      },
+      "latitude": 35.0872405,
+      "longitude": -80.8495849,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600110130",
+      "name": "MCDONALDS #37614 WAVERLY",
+      "address": "11620 Waverly Center Dr, Charlotte, NC 28105",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-04",
+        "score": 98.5,
+        "grade": "A",
+        "gradeDate": "2026-12-04",
+        "violations": []
+      },
+      "latitude": 35.0524768,
+      "longitude": -80.7690079,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600110764",
+      "name": "MEZCALI MEXICAN RESTAURANT",
+      "address": "14212 Statesville Rd, Huntersville, NC 28078",
+      "city": "Huntersville",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-04",
+        "score": 86.0,
+        "grade": "B",
+        "gradeDate": "2026-12-04",
+        "violations": []
+      },
+      "latitude": 35.4104307,
+      "longitude": -80.8549521,
+      "officialUrl": null
+    },
+    {
       "id": "us-mck-2060019523",
       "name": "NOT JUST COFFEE JAY STREET",
       "address": "1026 Jay St, Charlotte, NC 28208",
@@ -101,6 +272,44 @@
       "officialUrl": null
     },
     {
+      "id": "us-mck-20600111633",
+      "name": "POPEYES LOUISIANA KITCHEN #11520",
+      "address": "3318 Wilkinson Bv, Charlotte, NC 28208",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-04",
+        "score": 95.5,
+        "grade": "A",
+        "gradeDate": "2026-12-04",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060019186",
+      "name": "TOWN BREWING COMPANY",
+      "address": "800 Grandin Rd, Charlotte, NC 28208",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-04",
+        "score": 95.0,
+        "grade": "A",
+        "gradeDate": "2026-12-04",
+        "violations": []
+      },
+      "latitude": 35.2301463,
+      "longitude": -80.8655493,
+      "officialUrl": null
+    },
+    {
       "id": "us-mck-20600111043",
       "name": "TRU BY HILTON CHARLOTTE I-77",
       "address": "6125 Nations Ford Rd, Charlotte, NC 28217",
@@ -117,6 +326,25 @@
       },
       "latitude": 35.1647429,
       "longitude": -80.8944124,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600110986",
+      "name": "WHITE DUCK TACO SHOP MATTHEWS",
+      "address": "131 E John St\u00a0Ste A, Matthews, NC 28105",
+      "city": "Matthews",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-04",
+        "score": 95.0,
+        "grade": "A",
+        "gradeDate": "2026-12-04",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
       "officialUrl": null
     },
     {
@@ -27252,25 +27480,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600111633",
-      "name": "POPEYES LOUISIANA KITCHEN #11520",
-      "address": "3318 Wilkinson Bv, Charlotte, NC 28208",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-09-21",
-        "score": 93.0,
-        "grade": "A",
-        "gradeDate": "2026-09-21",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060017948",
       "name": "PUBLIX #1484 DELI",
       "address": "3110 Fincher Farm Rd, Matthews, NC 28105",
@@ -29947,25 +30156,6 @@
       },
       "latitude": 35.236993,
       "longitude": -80.9176602,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-2060019186",
-      "name": "TOWN BREWING COMPANY",
-      "address": "800 Grandin Rd, Charlotte, NC 28208",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-09-11",
-        "score": 96.0,
-        "grade": "A",
-        "gradeDate": "2026-09-11",
-        "violations": []
-      },
-      "latitude": 35.2301463,
-      "longitude": -80.8655493,
       "officialUrl": null
     },
     {
@@ -32724,25 +32914,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060017503",
-      "name": "CHAR BAR NO. 7",
-      "address": "3118 Fincher Farm Rd, Matthews, NC 28105",
-      "city": "Matthews",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-31",
-        "score": 95.0,
-        "grade": "A",
-        "gradeDate": "2026-08-31",
-        "violations": []
-      },
-      "latitude": 35.0817589,
-      "longitude": -80.7292511,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-20600111371",
       "name": "CHIPOTLE PARK ROAD #4508",
       "address": "4336 Park Rd, Charlotte, NC 28209",
@@ -33443,25 +33614,6 @@
       },
       "latitude": 35.0532133,
       "longitude": -80.7672829,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-2060017990",
-      "name": "AMERICAN DELI",
-      "address": "3210 Wilkinson Bv\u00a0Suite B3, Charlotte, NC 28208",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-27",
-        "score": 98.5,
-        "grade": "A",
-        "gradeDate": "2026-08-27",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
       "officialUrl": null
     },
     {
@@ -38880,44 +39032,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600111669",
-      "name": "LA VECINA",
-      "address": "1306 Central Ave, Charlotte, NC 28205",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-12",
-        "score": 99.0,
-        "grade": "A",
-        "gradeDate": "2026-08-12",
-        "violations": []
-      },
-      "latitude": 35.2206879,
-      "longitude": -80.8165686,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-2060018957",
-      "name": "LEROY FOX II",
-      "address": "1616 Camden Rd\u00a0Unit 150, Charlotte, NC 28203",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-12",
-        "score": 96.0,
-        "grade": "A",
-        "gradeDate": "2026-08-12",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-20600110057",
       "name": "MARGAUXS WINE, PIZZA, & MARKET",
       "address": "316 Main St, Pineville, NC 28134",
@@ -40248,25 +40362,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600110764",
-      "name": "MEZCALI MEXICAN RESTAURANT",
-      "address": "14212 Statesville Rd, Huntersville, NC 28078",
-      "city": "Huntersville",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-07",
-        "score": 92.5,
-        "grade": "A",
-        "gradeDate": "2026-08-07",
-        "violations": []
-      },
-      "latitude": 35.4104307,
-      "longitude": -80.8549521,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060014836",
       "name": "PANERA BREAD #774",
       "address": "1904 Matthews Township Py, Matthews, NC 28105",
@@ -40872,25 +40967,6 @@
       },
       "latitude": null,
       "longitude": null,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-2060016985",
-      "name": "ALL AMERICAN PUB",
-      "address": "200 E Bland St, Charlotte, NC 28203",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-05",
-        "score": 98.0,
-        "grade": "A",
-        "gradeDate": "2026-08-05",
-        "violations": []
-      },
-      "latitude": 35.2167443,
-      "longitude": -80.8542917,
       "officialUrl": null
     },
     {
@@ -48627,25 +48703,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600110986",
-      "name": "WHITE DUCK TACO SHOP MATTHEWS",
-      "address": "131 E John St\u00a0Ste A, Matthews, NC 28105",
-      "city": "Matthews",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-07-10",
-        "score": 92.0,
-        "grade": "A",
-        "gradeDate": "2026-07-10",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060019685",
       "name": "ACE NO.3",
       "address": "1001 Belmont Av, Charlotte, NC 28205",
@@ -52978,25 +53035,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600110515",
-      "name": "CRISPY BANH MI #4",
-      "address": "14825 Ballantyne Village Wy\u00a0Ste 175, Charlotte, NC 28277",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-05-26",
-        "score": 97.5,
-        "grade": "A",
-        "gradeDate": "2026-05-26",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-20600110043",
       "name": "GREEN BROTHERS SE",
       "address": "2725 South Bv\u00a0Suite B, Charlotte, NC 28209",
@@ -53567,25 +53605,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600110130",
-      "name": "MCDONALDS #37614 WAVERLY",
-      "address": "11620 Waverly Center Dr, Charlotte, NC 28105",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-05-11",
-        "score": 98.5,
-        "grade": "A",
-        "gradeDate": "2026-05-11",
-        "violations": []
-      },
-      "latitude": 35.0524768,
-      "longitude": -80.7690079,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060014215",
       "name": "PHILLY CORNER",
       "address": "8535 Hankins Rd, Charlotte, NC 28269",
@@ -53659,25 +53678,6 @@
       },
       "latitude": null,
       "longitude": null,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-20600110126",
-      "name": "MCDONALDS #33024 CARMEL COMMONS",
-      "address": "7721 Pineville-Matthews Rd, Charlotte, NC 28226",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-05-08",
-        "score": 98.5,
-        "grade": "A",
-        "gradeDate": "2026-05-08",
-        "violations": []
-      },
-      "latitude": 35.0872405,
-      "longitude": -80.8495849,
       "officialUrl": null
     },
     {
@@ -56493,5 +56493,5 @@
       "officialUrl": null
     }
   ],
-  "geocodedAt": "2026-12-04T17:02:28.184031+00:00"
+  "geocodedAt": "2026-12-05T17:13:34.394417+00:00"
 }
