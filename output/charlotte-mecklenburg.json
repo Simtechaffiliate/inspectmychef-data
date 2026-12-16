@@ -1,10 +1,314 @@
 {
-  "fetchedAt": "2026-12-16T03:50:48.407446+00:00",
+  "fetchedAt": "2026-12-16T19:01:34.416097+00:00",
   "source": "public.cdpehs.com (NC state Environmental Health)",
   "jurisdiction": "us-nc-mecklenburg",
   "description": "Restaurant inspections from Mecklenburg County, NC.",
-  "count": 2976,
+  "count": 2977,
   "restaurants": [
+    {
+      "id": "us-mck-20600110394",
+      "name": "220 C BANH MI & COFFEE",
+      "address": "10020 Monroe Rd\u00a0Ste 180, Charlotte, NC 28270",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-16",
+        "score": 98.5,
+        "grade": "A",
+        "gradeDate": "2026-12-16",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060017360",
+      "name": "CAFE SOUTH FAMILY RESTAURANT",
+      "address": "7910 Forest Pine Dr, Charlotte, NC 28273",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-16",
+        "score": 97.5,
+        "grade": "A",
+        "gradeDate": "2026-12-16",
+        "violations": []
+      },
+      "latitude": 35.1357817,
+      "longitude": -80.9052985,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600111486",
+      "name": "CHICK FIL A SOUTHEND #02044",
+      "address": "3015 South Bv, Charlotte, NC 28209",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-16",
+        "score": 98.5,
+        "grade": "A",
+        "gradeDate": "2026-12-16",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060015871",
+      "name": "CHILI'S GRILL & BAR #1110",
+      "address": "8325 Northlake Commons Bv, Charlotte, NC 28216",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-16",
+        "score": 98.0,
+        "grade": "A",
+        "gradeDate": "2026-12-16",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600110241",
+      "name": "CHURCH'S CHICKEN",
+      "address": "3217 Eastway Dr, Charlotte, NC 28205",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-16",
+        "score": 96.0,
+        "grade": "A",
+        "gradeDate": "2026-12-16",
+        "violations": []
+      },
+      "latitude": 35.2109994,
+      "longitude": -80.7816566,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060019754",
+      "name": "CLEAN EATZ",
+      "address": "2215 Ayrsley Town Bv\u00a0Suite B, Charlotte, NC 28273",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-16",
+        "score": 98.0,
+        "grade": "A",
+        "gradeDate": "2026-12-16",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060014640",
+      "name": "EL PULGARCITO",
+      "address": "4816 Central Av\u00a0Suite A, Charlotte, NC 28205",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-16",
+        "score": 98.5,
+        "grade": "A",
+        "gradeDate": "2026-12-16",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600110071",
+      "name": "EMPIRE PIZZA MINT HILL",
+      "address": "7024 Brighton Park Dr, Charlotte, NC 28227",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-16",
+        "score": 97.0,
+        "grade": "A",
+        "gradeDate": "2026-12-16",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060019471",
+      "name": "HAWK NEST CULINARY ARTS DEPT, THE",
+      "address": "7400 Tuckaseegee Rd, Charlotte, NC 28214",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-16",
+        "score": 97.0,
+        "grade": "A",
+        "gradeDate": "2026-12-16",
+        "violations": []
+      },
+      "latitude": 35.2476452,
+      "longitude": -80.9528847,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600110553",
+      "name": "HELLENIC",
+      "address": "1436 South Bv, Charlotte, NC 28203",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-16",
+        "score": 98.0,
+        "grade": "A",
+        "gradeDate": "2026-12-16",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600110272",
+      "name": "HOME 2 SUITES CHARLOTTE",
+      "address": "6025 Tyvola Glen Cr, Charlotte, NC 28217",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-16",
+        "score": 96.0,
+        "grade": "A",
+        "gradeDate": "2026-12-16",
+        "violations": []
+      },
+      "latitude": 35.1658671,
+      "longitude": -80.8930958,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600111815",
+      "name": "LOCAL MARKET #15",
+      "address": "9245 Wilkinson Blvd, Charlotte, NC 28214",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-16",
+        "score": 97.0,
+        "grade": "A",
+        "gradeDate": "2026-12-16",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600110929",
+      "name": "MENS CLUB OF CHARLOTTE",
+      "address": "444 Tyvola Rd, Charlotte, NC 28217",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-16",
+        "score": 97.5,
+        "grade": "A",
+        "gradeDate": "2026-12-16",
+        "violations": []
+      },
+      "latitude": 35.1631916,
+      "longitude": -80.886659,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600111387",
+      "name": "SHUFFLETOWN GRILL",
+      "address": "10220 Rozzelles Ferry Rd, Charlotte, NC 28214",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-16",
+        "score": 92.5,
+        "grade": "A",
+        "gradeDate": "2026-12-16",
+        "violations": []
+      },
+      "latitude": 35.3216571,
+      "longitude": -80.9528612,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600110800",
+      "name": "STK STEAKHOUSE",
+      "address": "201 S College St\u00a0Ste 010, Charlotte, NC 28202",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-16",
+        "score": 96.5,
+        "grade": "A",
+        "gradeDate": "2026-12-16",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600111679",
+      "name": "12 MASALA",
+      "address": "8829 E Wt Harris Bv\u00a0Suite 107, Charlotte, NC 28227",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-15",
+        "score": 96.0,
+        "grade": "A",
+        "gradeDate": "2026-12-15",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
     {
       "id": "us-mck-20600110305",
       "name": "ALOFT CHARLOTTE AIRPORT",
@@ -149,6 +453,25 @@
       "latestInspection": {
         "inspectionDate": "2026-12-15",
         "score": 98.0,
+        "grade": "A",
+        "gradeDate": "2026-12-15",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600111598",
+      "name": "HANAYA GARDEN",
+      "address": "9630 University City Bv, Charlotte, NC 28213",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-15",
+        "score": 100.0,
         "grade": "A",
         "gradeDate": "2026-12-15",
         "violations": []
@@ -29969,25 +30292,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600110394",
-      "name": "220 C BANH MI & COFFEE",
-      "address": "10020 Monroe Rd\u00a0Ste 180, Charlotte, NC 28270",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-09-23",
-        "score": 98.0,
-        "grade": "A",
-        "gradeDate": "2026-09-23",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-20600110989",
       "name": "BIG VIEW DINER",
       "address": "16637 Lancaster Hy, Charlotte, NC 28277",
@@ -30327,25 +30631,6 @@
       },
       "latitude": 35.1512113,
       "longitude": -80.8412914,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-20600111387",
-      "name": "SHUFFLETOWN GRILL",
-      "address": "10220 Rozzelles Ferry Rd, Charlotte, NC 28214",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-09-23",
-        "score": 94.0,
-        "grade": "A",
-        "gradeDate": "2026-09-23",
-        "violations": []
-      },
-      "latitude": 35.3216571,
-      "longitude": -80.9528612,
       "officialUrl": null
     },
     {
@@ -33389,25 +33674,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600110800",
-      "name": "STK STEAKHOUSE",
-      "address": "201 S College St\u00a0Ste 010, Charlotte, NC 28202",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-09-14",
-        "score": 91.0,
-        "grade": "A",
-        "gradeDate": "2026-09-14",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-20600110789",
       "name": "WAFFLE HOUSE #61",
       "address": "4739 South Bv, Charlotte, NC 28210",
@@ -35916,25 +36182,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060014640",
-      "name": "EL PULGARCITO",
-      "address": "4816 Central Av\u00a0Suite A, Charlotte, NC 28205",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-09-01",
-        "score": 98.5,
-        "grade": "A",
-        "gradeDate": "2026-09-01",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060010154",
       "name": "HOUSE OF LENG",
       "address": "2712 W Mallard Creek Church Rd, Charlotte, NC 28262",
@@ -37474,25 +37721,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060015871",
-      "name": "CHILI'S GRILL & BAR #1110",
-      "address": "8325 Northlake Commons Bv, Charlotte, NC 28216",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-26",
-        "score": 97.5,
-        "grade": "A",
-        "gradeDate": "2026-08-26",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-20600111342",
       "name": "CHINA BUFFET",
       "address": "4336 E. Independence Blvd, Charlotte, NC 28205",
@@ -37718,25 +37946,6 @@
       },
       "latitude": 35.3019478,
       "longitude": -80.749064,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-20600110929",
-      "name": "MENS CLUB OF CHARLOTTE",
-      "address": "444 Tyvola Rd, Charlotte, NC 28217",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-26",
-        "score": 98.0,
-        "grade": "A",
-        "gradeDate": "2026-08-26",
-        "violations": []
-      },
-      "latitude": 35.1631916,
-      "longitude": -80.886659,
       "officialUrl": null
     },
     {
@@ -40324,25 +40533,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600110553",
-      "name": "HELLENIC",
-      "address": "1436 South Bv, Charlotte, NC 28203",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-18",
-        "score": 97.0,
-        "grade": "A",
-        "gradeDate": "2026-08-18",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060016445",
       "name": "HICKORY TAVERN BIRKDALE",
       "address": "9526 Birkdale Crossing Dr, Huntersville, NC 28078",
@@ -41426,25 +41616,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600110071",
-      "name": "EMPIRE PIZZA MINT HILL",
-      "address": "7024 Brighton Park Dr, Charlotte, NC 28227",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-13",
-        "score": 97.5,
-        "grade": "A",
-        "gradeDate": "2026-08-13",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-20600110998",
       "name": "FOXCROFT WINE CO BIRKDALE",
       "address": "16915 Birkdale Commons Py\u00a0Ste A, Huntersville, NC 28078",
@@ -41721,25 +41892,6 @@
       "latestInspection": {
         "inspectionDate": "2026-08-12",
         "score": 97.5,
-        "grade": "A",
-        "gradeDate": "2026-08-12",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-20600111598",
-      "name": "HANAYA GARDEN",
-      "address": "9630 University City Bv, Charlotte, NC 28213",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-12",
-        "score": 98.5,
         "grade": "A",
         "gradeDate": "2026-08-12",
         "violations": []
@@ -43668,25 +43820,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600111486",
-      "name": "CHICK FIL A SOUTHEND #02044",
-      "address": "3015 South Bv, Charlotte, NC 28209",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-05",
-        "score": 99.5,
-        "grade": "A",
-        "gradeDate": "2026-08-05",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060018427",
       "name": "CIRCLE K #2721553/ SUBWAY #4290",
       "address": "7747 N Tryon St, Charlotte, NC 28262",
@@ -43782,25 +43915,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060019331",
-      "name": "FIREHOUSE SUBS",
-      "address": "9335 Center Lake Dr, Charlotte, NC 28216",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-05",
-        "score": 98.5,
-        "grade": "A",
-        "gradeDate": "2026-08-05",
-        "violations": []
-      },
-      "latitude": 35.3495382,
-      "longitude": -80.8549097,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060019333",
       "name": "FIREHOUSE SUBS",
       "address": "9826 Gilead Rd\u00a0C102, Huntersville, NC 28078",
@@ -43817,6 +43931,25 @@
       },
       "latitude": null,
       "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060019331",
+      "name": "FIREHOUSE SUBS",
+      "address": "9335 Center Lake Dr, Charlotte, NC 28216",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-08-05",
+        "score": 98.5,
+        "grade": "A",
+        "gradeDate": "2026-08-05",
+        "violations": []
+      },
+      "latitude": 35.3495382,
+      "longitude": -80.8549097,
       "officialUrl": null
     },
     {
@@ -44333,44 +44466,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600110241",
-      "name": "CHURCH'S CHICKEN",
-      "address": "3217 Eastway Dr, Charlotte, NC 28205",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-03",
-        "score": 97.0,
-        "grade": "A",
-        "gradeDate": "2026-08-03",
-        "violations": []
-      },
-      "latitude": 35.2109994,
-      "longitude": -80.7816566,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-2060019754",
-      "name": "CLEAN EATZ",
-      "address": "2215 Ayrsley Town Bv\u00a0Suite B, Charlotte, NC 28273",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-03",
-        "score": 97.5,
-        "grade": "A",
-        "gradeDate": "2026-08-03",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060019055",
       "name": "DUNKIN DONUTS #351990",
       "address": "9120 Harris Corners Py, Charlotte, NC 28269",
@@ -44881,25 +44976,6 @@
       },
       "latitude": null,
       "longitude": null,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-2060017360",
-      "name": "CAFE SOUTH FAMILY RESTAURANT",
-      "address": "7910 Forest Pine Dr, Charlotte, NC 28273",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-07-30",
-        "score": 99.0,
-        "grade": "A",
-        "gradeDate": "2026-07-30",
-        "violations": []
-      },
-      "latitude": 35.1357817,
-      "longitude": -80.9052985,
       "officialUrl": null
     },
     {
@@ -49539,25 +49615,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600111679",
-      "name": "12 MASALA",
-      "address": "8829 E Wt Harris Bv\u00a0Suite 107, Charlotte, NC 28227",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-07-15",
-        "score": 98.5,
-        "grade": "A",
-        "gradeDate": "2026-07-15",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060018771",
       "name": "AMERICAN DELI EASTWAY",
       "address": "3124 Eastway Dr, Charlotte, NC 28205",
@@ -53168,25 +53225,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600110272",
-      "name": "HOME 2 SUITES CHARLOTTE",
-      "address": "6025 Tyvola Glen Cr, Charlotte, NC 28217",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-06-24",
-        "score": 99.5,
-        "grade": "A",
-        "gradeDate": "2026-06-24",
-        "violations": []
-      },
-      "latitude": 35.1658671,
-      "longitude": -80.8930958,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-20600111069",
       "name": "LA PARISIENNE COCOTTE",
       "address": "9623 Bailey Rd\u00a0Ste 110, Cornelius, NC 28031",
@@ -54191,25 +54229,6 @@
       },
       "latitude": null,
       "longitude": null,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-2060019471",
-      "name": "HAWK NEST CULINARY ARTS DEPT, THE",
-      "address": "7400 Tuckaseegee Rd, Charlotte, NC 28214",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-05-18",
-        "score": 97.5,
-        "grade": "A",
-        "gradeDate": "2026-05-18",
-        "violations": []
-      },
-      "latitude": 35.2476452,
-      "longitude": -80.9528847,
       "officialUrl": null
     },
     {
@@ -56550,5 +56569,5 @@
       "officialUrl": null
     }
   ],
-  "geocodedAt": "2026-12-16T03:50:53.696327+00:00"
+  "geocodedAt": "2026-12-16T19:01:40.805629+00:00"
 }
