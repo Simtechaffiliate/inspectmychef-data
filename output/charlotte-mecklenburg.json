@@ -1,10 +1,466 @@
 {
-  "fetchedAt": "2026-12-15T05:03:23.180217+00:00",
+  "fetchedAt": "2026-12-16T03:50:48.407446+00:00",
   "source": "public.cdpehs.com (NC state Environmental Health)",
   "jurisdiction": "us-nc-mecklenburg",
   "description": "Restaurant inspections from Mecklenburg County, NC.",
   "count": 2976,
   "restaurants": [
+    {
+      "id": "us-mck-20600110305",
+      "name": "ALOFT CHARLOTTE AIRPORT",
+      "address": "3928 Memorial Py, Charlotte, NC 28217",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-15",
+        "score": 97.0,
+        "grade": "A",
+        "gradeDate": "2026-12-15",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060018463",
+      "name": "BEN THANH VIETNAMESE RESTAURANT",
+      "address": "1806 Windsor Square Dr, Matthews, NC 28105",
+      "city": "Matthews",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-15",
+        "score": 96.5,
+        "grade": "A",
+        "gradeDate": "2026-12-15",
+        "violations": []
+      },
+      "latitude": 35.1339878,
+      "longitude": -80.7100976,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060015803",
+      "name": "CARRIER CORPORATION CAFETERIA",
+      "address": "9701 Old Statesville Rd, Charlotte, NC 28269",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-15",
+        "score": 97.0,
+        "grade": "A",
+        "gradeDate": "2026-12-15",
+        "violations": []
+      },
+      "latitude": 35.3533539,
+      "longitude": -80.8259363,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600110493",
+      "name": "CAVA DIGITAL KITCHEN CARMEL COMMONS",
+      "address": "7631 Pineville-Matthews Rd, Charlotte, NC 28226",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-15",
+        "score": 98.5,
+        "grade": "A",
+        "gradeDate": "2026-12-15",
+        "violations": []
+      },
+      "latitude": 35.0876315,
+      "longitude": -80.8485026,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600111133",
+      "name": "CHUCK E CHEESE #S064",
+      "address": "7701 Pineville-Matthews Rd, Charlotte, NC 28226",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-15",
+        "score": 97.5,
+        "grade": "A",
+        "gradeDate": "2026-12-15",
+        "violations": []
+      },
+      "latitude": 35.0861735,
+      "longitude": -80.8501102,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600110538",
+      "name": "DUNKIN DONUTS #341168",
+      "address": "5133 South Bv, Charlotte, NC 28217",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-15",
+        "score": 98.5,
+        "grade": "A",
+        "gradeDate": "2026-12-15",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060018570",
+      "name": "DUNKIN DONUTS/BASKIN ROBBINS",
+      "address": "19921 Zion Av\u00a0Suite C-1, Cornelius, NC 28031",
+      "city": "Cornelius",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-15",
+        "score": 95.0,
+        "grade": "A",
+        "gradeDate": "2026-12-15",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060019994",
+      "name": "FIVE GUYS BURGERS AND FRIES #1990",
+      "address": "17078 Nat Bynum Ln\u00a0Suite 1, Cornelius, NC 28031",
+      "city": "Cornelius",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-15",
+        "score": 98.0,
+        "grade": "A",
+        "gradeDate": "2026-12-15",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600111414",
+      "name": "HILTON GARDEN INN NORTH",
+      "address": "9315 Statesville Rd, Charlotte, NC 28269",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-15",
+        "score": 96.5,
+        "grade": "A",
+        "gradeDate": "2026-12-15",
+        "violations": []
+      },
+      "latitude": 35.347899,
+      "longitude": -80.8414444,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600110194",
+      "name": "HYATT HOUSE CHARLOTTE REA FARMS",
+      "address": "9930 Sandy Rock Pl, Charlotte, NC 28277",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-15",
+        "score": 95.0,
+        "grade": "A",
+        "gradeDate": "2026-12-15",
+        "violations": []
+      },
+      "latitude": 35.0514647,
+      "longitude": -80.7739848,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060017632",
+      "name": "JERSEY MIKES SUBS",
+      "address": "11112 S Tryon St, Charlotte, NC 28273",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-15",
+        "score": 97.0,
+        "grade": "A",
+        "gradeDate": "2026-12-15",
+        "violations": []
+      },
+      "latitude": 35.1167768,
+      "longitude": -80.9621809,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600111269",
+      "name": "KABOB-JE ROTISSERIE & GRILLE",
+      "address": "2233 Matthews Township Py\u00a0Suite E, Matthews, NC 28105",
+      "city": "Matthews",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-15",
+        "score": 98.0,
+        "grade": "A",
+        "gradeDate": "2026-12-15",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600111620",
+      "name": "MAD GREEK",
+      "address": "5011 South Bv, Charlotte, NC 28217",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-15",
+        "score": 98.0,
+        "grade": "A",
+        "gradeDate": "2026-12-15",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060010125",
+      "name": "MELTING POT",
+      "address": "901 S Kings Dr, Charlotte, NC 28204",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-15",
+        "score": 98.0,
+        "grade": "A",
+        "gradeDate": "2026-12-15",
+        "violations": []
+      },
+      "latitude": 35.2070055,
+      "longitude": -80.8352226,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600111363",
+      "name": "PAINTED ROOSTER, THE",
+      "address": "1601 Central Ave, Charlotte, NC 28205",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-15",
+        "score": 97.5,
+        "grade": "A",
+        "gradeDate": "2026-12-15",
+        "violations": []
+      },
+      "latitude": 35.2205353,
+      "longitude": -80.8118359,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060015973",
+      "name": "PANDA EXPRESS #1252",
+      "address": "101 Seneca Pl, Charlotte, NC 28210",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-15",
+        "score": 97.5,
+        "grade": "A",
+        "gradeDate": "2026-12-15",
+        "violations": []
+      },
+      "latitude": 35.167866,
+      "longitude": -80.875888,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600111546",
+      "name": "PANDA EXPRESS #3876",
+      "address": "10329 Cane Creek Dr, Huntersville, NC 28078",
+      "city": "Huntersville",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-15",
+        "score": 99.5,
+        "grade": "A",
+        "gradeDate": "2026-12-15",
+        "violations": []
+      },
+      "latitude": 35.3704761,
+      "longitude": -80.8296753,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060019636",
+      "name": "RESIDENCE INN CHARLOTTE SOUTHPARK",
+      "address": "6030 Piedmont Row Dr S, Charlotte, NC 28210",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-15",
+        "score": 97.5,
+        "grade": "A",
+        "gradeDate": "2026-12-15",
+        "violations": []
+      },
+      "latitude": 35.1486863,
+      "longitude": -80.8399571,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600110905",
+      "name": "SOUTH END HIDEAWAY",
+      "address": "332 W Bland St\u00a0Unit B, Charlotte, NC 28203",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-15",
+        "score": 97.0,
+        "grade": "A",
+        "gradeDate": "2026-12-15",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600110739",
+      "name": "SUSHI HANA",
+      "address": "1515 S Tryon St, Charlotte, NC 28203",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-15",
+        "score": 96.5,
+        "grade": "A",
+        "gradeDate": "2026-12-15",
+        "violations": []
+      },
+      "latitude": 35.2152861,
+      "longitude": -80.8577064,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060017408",
+      "name": "TRES PESOS",
+      "address": "100 W Woodlawn Rd, Charlotte, NC 28217",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-15",
+        "score": 98.0,
+        "grade": "A",
+        "gradeDate": "2026-12-15",
+        "violations": []
+      },
+      "latitude": 35.179317,
+      "longitude": -80.884176,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600111356",
+      "name": "TYBER CREEK PUB",
+      "address": "1501 S Mint St, Charlotte, NC 28203",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-15",
+        "score": 98.0,
+        "grade": "A",
+        "gradeDate": "2026-12-15",
+        "violations": []
+      },
+      "latitude": 35.2188399,
+      "longitude": -80.8606164,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060018137",
+      "name": "WATERBEAN COFFEE",
+      "address": "9705 Sam Furr Rd\u00a0Suite A, Huntersville, NC 28078",
+      "city": "Huntersville",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-15",
+        "score": 92.0,
+        "grade": "A",
+        "gradeDate": "2026-12-15",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060019265",
+      "name": "YAFO MIDWOOD",
+      "address": "1331 Central Av\u00a0101, Charlotte, NC 28205",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-15",
+        "score": 99.0,
+        "grade": "A",
+        "gradeDate": "2026-12-15",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
     {
       "id": "us-mck-2060018786",
       "name": "ALOFT CHARLOTTE BALLANTYNE",
@@ -136,6 +592,25 @@
       },
       "latitude": null,
       "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060019585",
+      "name": "CRAB DU JOUR",
+      "address": "1015 Chancellor Park Dr, Charlotte, NC 28213",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-14",
+        "score": 96.0,
+        "grade": "A",
+        "gradeDate": "2026-12-14",
+        "violations": []
+      },
+      "latitude": 35.2938804,
+      "longitude": -80.741932,
       "officialUrl": null
     },
     {
@@ -364,6 +839,25 @@
       },
       "latitude": null,
       "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060019303",
+      "name": "NUVOLE22",
+      "address": "220 E Trade St, Charlotte, NC 28202",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-14",
+        "score": 97.5,
+        "grade": "A",
+        "gradeDate": "2026-12-14",
+        "violations": []
+      },
+      "latitude": 35.2251738,
+      "longitude": -80.8415883,
       "officialUrl": null
     },
     {
@@ -23813,25 +24307,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600111414",
-      "name": "HILTON GARDEN INN NORTH",
-      "address": "9315 Statesville Rd, Charlotte, NC 28269",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-10-12",
-        "score": 96.5,
-        "grade": "A",
-        "gradeDate": "2026-10-12",
-        "violations": []
-      },
-      "latitude": 35.347899,
-      "longitude": -80.8414444,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-20600110459",
       "name": "JACK IN THE BOX #6819",
       "address": "10121 N Tryon St, Charlotte, NC 28262",
@@ -31717,25 +32192,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060019994",
-      "name": "FIVE GUYS BURGERS AND FRIES #1990",
-      "address": "17078 Nat Bynum Ln\u00a0Suite 1, Cornelius, NC 28031",
-      "city": "Cornelius",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-09-16",
-        "score": 99.0,
-        "grade": "A",
-        "gradeDate": "2026-09-16",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060019751",
       "name": "GOODYEAR HOUSE, THE",
       "address": "3032 N Davidson St, Charlotte, NC 28205",
@@ -32113,25 +32569,6 @@
       },
       "latitude": null,
       "longitude": null,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-2060017408",
-      "name": "TRES PESOS",
-      "address": "100 W Woodlawn Rd, Charlotte, NC 28217",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-09-16",
-        "score": 98.0,
-        "grade": "A",
-        "gradeDate": "2026-09-16",
-        "violations": []
-      },
-      "latitude": 35.179317,
-      "longitude": -80.884176,
       "officialUrl": null
     },
     {
@@ -34263,25 +34700,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600111546",
-      "name": "PANDA EXPRESS #3876",
-      "address": "10329 Cane Creek Dr, Huntersville, NC 28078",
-      "city": "Huntersville",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-09-08",
-        "score": 99.5,
-        "grade": "A",
-        "gradeDate": "2026-09-08",
-        "violations": []
-      },
-      "latitude": 35.3704761,
-      "longitude": -80.8296753,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060019482",
       "name": "RAI LAY",
       "address": "1520 South Bv\u00a0Suite 130, Charlotte, NC 28203",
@@ -35384,25 +35802,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600111356",
-      "name": "TYBER CREEK PUB",
-      "address": "1501 S Mint St, Charlotte, NC 28203",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-09-02",
-        "score": 98.5,
-        "grade": "A",
-        "gradeDate": "2026-09-02",
-        "violations": []
-      },
-      "latitude": 35.2188399,
-      "longitude": -80.8606164,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060015920",
       "name": "ZAXBY`S #73",
       "address": "6340 W Sugar Creek Rd, Charlotte, NC 28269",
@@ -35552,25 +35951,6 @@
       },
       "latitude": 35.3411235,
       "longitude": -80.7646221,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-20600111363",
-      "name": "PAINTED ROOSTER, THE",
-      "address": "1601 Central Ave, Charlotte, NC 28205",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-09-01",
-        "score": 94.5,
-        "grade": "A",
-        "gradeDate": "2026-09-01",
-        "violations": []
-      },
-      "latitude": 35.2205353,
-      "longitude": -80.8118359,
       "officialUrl": null
     },
     {
@@ -37569,25 +37949,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600110739",
-      "name": "SUSHI HANA",
-      "address": "1515 S Tryon St, Charlotte, NC 28203",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-26",
-        "score": 97.0,
-        "grade": "A",
-        "gradeDate": "2026-08-26",
-        "violations": []
-      },
-      "latitude": 35.2152861,
-      "longitude": -80.8577064,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060016479",
       "name": "TOPS CHINA",
       "address": "2127 Beatties Ford Rd\u00a0Suite A, Charlotte, NC 28216",
@@ -38250,25 +38611,6 @@
       },
       "latitude": null,
       "longitude": null,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-2060010125",
-      "name": "MELTING POT",
-      "address": "901 S Kings Dr, Charlotte, NC 28204",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-24",
-        "score": 99.5,
-        "grade": "A",
-        "gradeDate": "2026-08-24",
-        "violations": []
-      },
-      "latitude": 35.2070055,
-      "longitude": -80.8352226,
       "officialUrl": null
     },
     {
@@ -39336,25 +39678,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600110493",
-      "name": "CAVA DIGITAL KITCHEN CARMEL COMMONS",
-      "address": "7631 Pineville-Matthews Rd, Charlotte, NC 28226",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-19",
-        "score": 98.5,
-        "grade": "A",
-        "gradeDate": "2026-08-19",
-        "violations": []
-      },
-      "latitude": 35.0876315,
-      "longitude": -80.8485026,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060018830",
       "name": "CHIPOTLE MEXICAN GRILL # 2751",
       "address": "11619 Waverly Center Dr, Charlotte, NC 28277",
@@ -39811,25 +40134,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060019265",
-      "name": "YAFO MIDWOOD",
-      "address": "1331 Central Av\u00a0101, Charlotte, NC 28205",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-19",
-        "score": 99.5,
-        "grade": "A",
-        "gradeDate": "2026-08-19",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060014329",
       "name": "BIG BITEZ GRILL",
       "address": "20430 West Catawba Av, Cornelius, NC 28031",
@@ -40087,25 +40391,6 @@
       "latestInspection": {
         "inspectionDate": "2026-08-18",
         "score": 99.5,
-        "grade": "A",
-        "gradeDate": "2026-08-18",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-20600111620",
-      "name": "MAD GREEK",
-      "address": "5011 South Bv, Charlotte, NC 28217",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-18",
-        "score": 96.5,
         "grade": "A",
         "gradeDate": "2026-08-18",
         "violations": []
@@ -43839,25 +44124,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060019585",
-      "name": "CRAB DU JOUR",
-      "address": "1015 Chancellor Park Dr, Charlotte, NC 28213",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-04",
-        "score": 98.0,
-        "grade": "A",
-        "gradeDate": "2026-08-04",
-        "violations": []
-      },
-      "latitude": 35.2938804,
-      "longitude": -80.741932,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-20600111699",
       "name": "DESI DISTRICT",
       "address": "120 N Cedar St Ste 765, Charlotte, NC 28202",
@@ -43950,25 +44216,6 @@
       },
       "latitude": null,
       "longitude": null,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-2060015973",
-      "name": "PANDA EXPRESS #1252",
-      "address": "101 Seneca Pl, Charlotte, NC 28210",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-04",
-        "score": 97.5,
-        "grade": "A",
-        "gradeDate": "2026-08-04",
-        "violations": []
-      },
-      "latitude": 35.167866,
-      "longitude": -80.875888,
       "officialUrl": null
     },
     {
@@ -48114,25 +48361,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060015803",
-      "name": "CARRIER CORPORATION CAFETERIA",
-      "address": "9701 Old Statesville Rd, Charlotte, NC 28269",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-07-20",
-        "score": 98.0,
-        "grade": "A",
-        "gradeDate": "2026-07-20",
-        "violations": []
-      },
-      "latitude": 35.3533539,
-      "longitude": -80.8259363,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-20600111541",
       "name": "HALF SHELL",
       "address": "2161 Hawkins St\u00a0Suite 130A, Charlotte, NC 28203",
@@ -48798,25 +49026,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060018463",
-      "name": "BEN THANH VIETNAMESE RESTAURANT",
-      "address": "1806 Windsor Square Dr, Matthews, NC 28105",
-      "city": "Matthews",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-07-16",
-        "score": 98.0,
-        "grade": "A",
-        "gradeDate": "2026-07-16",
-        "violations": []
-      },
-      "latitude": 35.1339878,
-      "longitude": -80.7100976,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-20600110581",
       "name": "BIGGBY COFFEE STORE 792",
       "address": "10215 Mcintyre Ridge Rd\u00a0Ste 100, Pineville, NC 28134",
@@ -49023,25 +49232,6 @@
       },
       "latitude": 35.1605052,
       "longitude": -80.9730535,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-20600111269",
-      "name": "KABOB-JE ROTISSERIE & GRILLE",
-      "address": "2233 Matthews Township Py\u00a0Suite E, Matthews, NC 28105",
-      "city": "Matthews",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-07-16",
-        "score": 98.5,
-        "grade": "A",
-        "gradeDate": "2026-07-16",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
       "officialUrl": null
     },
     {
@@ -52731,25 +52921,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060018137",
-      "name": "WATERBEAN COFFEE",
-      "address": "9705 Sam Furr Rd\u00a0Suite A, Huntersville, NC 28078",
-      "city": "Huntersville",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-06-30",
-        "score": 98.5,
-        "grade": "A",
-        "gradeDate": "2026-06-30",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060019557",
       "name": "JENIS SPLENDID ICE CREAM PARK ROAD",
       "address": "4203 Park Rd, Charlotte, NC 28209",
@@ -53358,25 +53529,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600110305",
-      "name": "ALOFT CHARLOTTE AIRPORT",
-      "address": "3928 Memorial Py, Charlotte, NC 28217",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-06-17",
-        "score": 98.0,
-        "grade": "A",
-        "gradeDate": "2026-06-17",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-20600110473",
       "name": "JACK IN THE BOX #6825",
       "address": "10730 S Tryon St, Charlotte, NC 28273",
@@ -53425,25 +53577,6 @@
       "latestInspection": {
         "inspectionDate": "2026-06-17",
         "score": 99.0,
-        "grade": "A",
-        "gradeDate": "2026-06-17",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-20600110905",
-      "name": "SOUTH END HIDEAWAY",
-      "address": "332 W Bland St\u00a0Unit B, Charlotte, NC 28203",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-06-17",
-        "score": 97.0,
         "grade": "A",
         "gradeDate": "2026-06-17",
         "violations": []
@@ -53700,25 +53833,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060017632",
-      "name": "JERSEY MIKES SUBS",
-      "address": "11112 S Tryon St, Charlotte, NC 28273",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-06-08",
-        "score": 97.5,
-        "grade": "A",
-        "gradeDate": "2026-06-08",
-        "violations": []
-      },
-      "latitude": 35.1167768,
-      "longitude": -80.9621809,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-20600111304",
       "name": "PIZZA HUT #788348",
       "address": "5618 Albemarle Rd\u00a0Ste 100B, Charlotte, NC 28212",
@@ -53890,25 +54004,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060018570",
-      "name": "DUNKIN DONUTS/BASKIN ROBBINS",
-      "address": "19921 Zion Av\u00a0Suite C-1, Cornelius, NC 28031",
-      "city": "Cornelius",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-06-02",
-        "score": 90.5,
-        "grade": "A",
-        "gradeDate": "2026-06-02",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060019917",
       "name": "VIN MASTER",
       "address": "2000 South Bv\u00a0Ste 610, Charlotte, NC 28203",
@@ -54001,25 +54096,6 @@
       },
       "latitude": null,
       "longitude": null,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-2060019636",
-      "name": "RESIDENCE INN CHARLOTTE SOUTHPARK",
-      "address": "6030 Piedmont Row Dr S, Charlotte, NC 28210",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-05-28",
-        "score": 98.0,
-        "grade": "A",
-        "gradeDate": "2026-05-28",
-        "violations": []
-      },
-      "latitude": 35.1486863,
-      "longitude": -80.8399571,
       "officialUrl": null
     },
     {
@@ -54783,25 +54859,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600110538",
-      "name": "DUNKIN DONUTS #341168",
-      "address": "5133 South Bv, Charlotte, NC 28217",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-04-02",
-        "score": 98.5,
-        "grade": "A",
-        "gradeDate": "2026-04-02",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-20600111585",
       "name": "HAMPTON INN CHARLOTTE UNIVERSITY PLACE",
       "address": "8419 N Tryon St, Charlotte, NC 28262",
@@ -55141,25 +55198,6 @@
       },
       "latitude": null,
       "longitude": null,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-20600110194",
-      "name": "HYATT HOUSE CHARLOTTE REA FARMS",
-      "address": "9930 Sandy Rock Pl, Charlotte, NC 28277",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-03-09",
-        "score": 98.5,
-        "grade": "A",
-        "gradeDate": "2026-03-09",
-        "violations": []
-      },
-      "latitude": 35.0514647,
-      "longitude": -80.7739848,
       "officialUrl": null
     },
     {
@@ -55524,25 +55562,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060019303",
-      "name": "NUVOLE22",
-      "address": "220 E Trade St, Charlotte, NC 28202",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-01-23",
-        "score": 97.0,
-        "grade": "A",
-        "gradeDate": "2026-01-23",
-        "violations": []
-      },
-      "latitude": 35.2251738,
-      "longitude": -80.8415883,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060016921",
       "name": "WENDY'S - CHARLOTTE AIRPORT",
       "address": "5501 Josh Birmingham Py\u00a0A5, Charlotte, NC 28208",
@@ -55578,25 +55597,6 @@
       },
       "latitude": null,
       "longitude": null,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-20600111133",
-      "name": "CHUCK E CHEESE #S064",
-      "address": "7701 Pineville-Matthews Rd, Charlotte, NC 28226",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-01-09",
-        "score": 97.5,
-        "grade": "A",
-        "gradeDate": "2026-01-09",
-        "violations": []
-      },
-      "latitude": 35.0861735,
-      "longitude": -80.8501102,
       "officialUrl": null
     },
     {
@@ -56550,5 +56550,5 @@
       "officialUrl": null
     }
   ],
-  "geocodedAt": "2026-12-15T05:03:32.326583+00:00"
+  "geocodedAt": "2026-12-16T03:50:53.696327+00:00"
 }
