@@ -1,10 +1,48 @@
 {
-  "fetchedAt": "2026-12-16T19:01:34.416097+00:00",
+  "fetchedAt": "2026-12-17T15:12:35.116961+00:00",
   "source": "public.cdpehs.com (NC state Environmental Health)",
   "jurisdiction": "us-nc-mecklenburg",
   "description": "Restaurant inspections from Mecklenburg County, NC.",
-  "count": 2977,
+  "count": 2975,
   "restaurants": [
+    {
+      "id": "us-mck-20600111040",
+      "name": "MAMAKA BOWLS",
+      "address": "200 W Tremont Av\u00a0Ste 102, Charlotte, NC 28203",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-17",
+        "score": 95.0,
+        "grade": "A",
+        "gradeDate": "2026-12-17",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060016040",
+      "name": "PANERA BREAD #1218",
+      "address": "5940 Fairview Rd, Charlotte, NC 28210",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-17",
+        "score": 98.5,
+        "grade": "A",
+        "gradeDate": "2026-12-17",
+        "violations": []
+      },
+      "latitude": 35.1512113,
+      "longitude": -80.8412914,
+      "officialUrl": null
+    },
     {
       "id": "us-mck-20600110394",
       "name": "220 C BANH MI & COFFEE",
@@ -44,6 +82,25 @@
       "officialUrl": null
     },
     {
+      "id": "us-mck-2060019491",
+      "name": "CAVA WAVERLY",
+      "address": "6307 Providence Farm Ln, Charlotte, NC 28277",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-16",
+        "score": 92.0,
+        "grade": "A",
+        "gradeDate": "2026-12-16",
+        "violations": []
+      },
+      "latitude": 35.0560766,
+      "longitude": -80.7690557,
+      "officialUrl": null
+    },
+    {
       "id": "us-mck-20600111486",
       "name": "CHICK FIL A SOUTHEND #02044",
       "address": "3015 South Bv, Charlotte, NC 28209",
@@ -79,6 +136,25 @@
       },
       "latitude": null,
       "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060015936",
+      "name": "CHIPOTLE MEXICAN GRILL #0991",
+      "address": "2921 Providence Rd, Charlotte, NC 28211",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-16",
+        "score": 98.0,
+        "grade": "A",
+        "gradeDate": "2026-12-16",
+        "violations": []
+      },
+      "latitude": 35.1708662,
+      "longitude": -80.8073422,
       "officialUrl": null
     },
     {
@@ -158,6 +234,25 @@
       "officialUrl": null
     },
     {
+      "id": "us-mck-20600111254",
+      "name": "EVEREST BISTRO",
+      "address": "2910 Mt Holly-Huntersville Rd\u00a0Ste A & B, Charlotte, NC 28214",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-16",
+        "score": 86.5,
+        "grade": "B",
+        "gradeDate": "2026-12-16",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
       "id": "us-mck-2060019471",
       "name": "HAWK NEST CULINARY ARTS DEPT, THE",
       "address": "7400 Tuckaseegee Rd, Charlotte, NC 28214",
@@ -196,6 +291,25 @@
       "officialUrl": null
     },
     {
+      "id": "us-mck-2060019301",
+      "name": "HELLO CHICKEN",
+      "address": "8700 Pineville-Matthews Rd\u00a0Suite 570, Charlotte, NC 28226",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-16",
+        "score": 95.0,
+        "grade": "A",
+        "gradeDate": "2026-12-16",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
       "id": "us-mck-20600110272",
       "name": "HOME 2 SUITES CHARLOTTE",
       "address": "6025 Tyvola Glen Cr, Charlotte, NC 28217",
@@ -212,6 +326,25 @@
       },
       "latitude": 35.1658671,
       "longitude": -80.8930958,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060017140",
+      "name": "ICHIBAN SUSHI & HIBACHI BUFFET",
+      "address": "3302 Queen City Dr, Charlotte, NC 28208",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-16",
+        "score": 96.0,
+        "grade": "A",
+        "gradeDate": "2026-12-16",
+        "violations": []
+      },
+      "latitude": 35.2405313,
+      "longitude": -80.919687,
       "officialUrl": null
     },
     {
@@ -253,6 +386,82 @@
       "officialUrl": null
     },
     {
+      "id": "us-mck-20600111484",
+      "name": "NADC BURGER CHARLOTTE",
+      "address": "320 S Tryon St\u00a0Ste 110, Charlotte, NC 28202",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-16",
+        "score": 95.0,
+        "grade": "A",
+        "gradeDate": "2026-12-16",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600111662",
+      "name": "PALM BERRIES QUAIL CORNERS",
+      "address": "8428 Park Rd, Charlotte, NC 28210",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-16",
+        "score": 96.0,
+        "grade": "A",
+        "gradeDate": "2026-12-16",
+        "violations": []
+      },
+      "latitude": 35.1173588,
+      "longitude": -80.8570081,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060018099",
+      "name": "RU RU'S TACOS + TEQUILA",
+      "address": "715 Providence Rd, Charlotte, NC 28207",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-16",
+        "score": 98.0,
+        "grade": "A",
+        "gradeDate": "2026-12-16",
+        "violations": []
+      },
+      "latitude": 35.2003148,
+      "longitude": -80.8247294,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060018466",
+      "name": "SEOUL FOOD MEAT COMPANY",
+      "address": "1400 S Church St\u00a0Suite A, Charlotte, NC 28203",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-16",
+        "score": 94.0,
+        "grade": "A",
+        "gradeDate": "2026-12-16",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
       "id": "us-mck-20600111387",
       "name": "SHUFFLETOWN GRILL",
       "address": "10220 Rozzelles Ferry Rd, Charlotte, NC 28214",
@@ -288,6 +497,25 @@
       },
       "latitude": null,
       "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060019042",
+      "name": "UMAMI POKERITO",
+      "address": "7510 Pineville-Matthews Rd, Charlotte, NC 28226",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-16",
+        "score": 98.5,
+        "grade": "A",
+        "gradeDate": "2026-12-16",
+        "violations": []
+      },
+      "latitude": 35.0882306,
+      "longitude": -80.8453962,
       "officialUrl": null
     },
     {
@@ -25181,25 +25409,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600111254",
-      "name": "EVEREST BISTRO",
-      "address": "2910 Mt Holly-Huntersville Rd\u00a0Ste A & B, Charlotte, NC 28214",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-10-09",
-        "score": 90.0,
-        "grade": "A",
-        "gradeDate": "2026-10-09",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060019609",
       "name": "HAWTHORNES NY PIZZA & BAR BLAKENEY",
       "address": "8420 Rea Rd, Charlotte, NC 28277",
@@ -30349,25 +30558,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060019491",
-      "name": "CAVA WAVERLY",
-      "address": "6307 Providence Farm Ln, Charlotte, NC 28277",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-09-23",
-        "score": 96.0,
-        "grade": "A",
-        "gradeDate": "2026-09-23",
-        "violations": []
-      },
-      "latitude": 35.0560766,
-      "longitude": -80.7690557,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060013823",
       "name": "CHINA CAFE",
       "address": "10230 Berkeley Place Dr\u00a0Suite 150, Charlotte, NC 28262",
@@ -30612,25 +30802,6 @@
       },
       "latitude": 35.2271575,
       "longitude": -80.8405483,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-2060016040",
-      "name": "PANERA BREAD #1218",
-      "address": "5940 Fairview Rd, Charlotte, NC 28210",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-09-23",
-        "score": 99.0,
-        "grade": "A",
-        "gradeDate": "2026-09-23",
-        "violations": []
-      },
-      "latitude": 35.1512113,
-      "longitude": -80.8412914,
       "officialUrl": null
     },
     {
@@ -34244,25 +34415,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060018099",
-      "name": "RU RU'S TACOS + TEQUILA",
-      "address": "715 Providence Rd, Charlotte, NC 28207",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-09-10",
-        "score": 98.5,
-        "grade": "A",
-        "gradeDate": "2026-09-10",
-        "violations": []
-      },
-      "latitude": 35.2003148,
-      "longitude": -80.8247294,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060018094",
       "name": "UNCC SOUTH VILLAGE CROSSING DINING FACILITY",
       "address": "9201 University City Bv, Charlotte, NC 28223",
@@ -34520,25 +34672,6 @@
       "latestInspection": {
         "inspectionDate": "2026-09-09",
         "score": 97.0,
-        "grade": "A",
-        "gradeDate": "2026-09-09",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-2060019301",
-      "name": "HELLO CHICKEN",
-      "address": "8700 Pineville-Matthews Rd\u00a0Suite 570, Charlotte, NC 28226",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-09-09",
-        "score": 97.5,
         "grade": "A",
         "gradeDate": "2026-09-09",
         "violations": []
@@ -35552,25 +35685,6 @@
       },
       "latitude": null,
       "longitude": null,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-2060019042",
-      "name": "UMAMI POKERITO",
-      "address": "7510 Pineville-Matthews Rd, Charlotte, NC 28226",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-09-03",
-        "score": 99.5,
-        "grade": "A",
-        "gradeDate": "2026-09-03",
-        "violations": []
-      },
-      "latitude": 35.0882306,
-      "longitude": -80.8453962,
       "officialUrl": null
     },
     {
@@ -40685,25 +40799,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060018466",
-      "name": "SEOUL FOOD MEAT COMPANY",
-      "address": "1400 S Church St\u00a0Suite A, Charlotte, NC 28203",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-18",
-        "score": 94.0,
-        "grade": "A",
-        "gradeDate": "2026-08-18",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060017594",
       "name": "TENDERS",
       "address": "18341 Statesville Rd, Cornelius, NC 28031",
@@ -40796,25 +40891,6 @@
       },
       "latitude": 35.1383002,
       "longitude": -80.6834328,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-2060015936",
-      "name": "CHIPOTLE MEXICAN GRILL #0991",
-      "address": "2921 Providence Rd, Charlotte, NC 28211",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-17",
-        "score": 96.0,
-        "grade": "A",
-        "gradeDate": "2026-08-17",
-        "violations": []
-      },
-      "latitude": 35.1708662,
-      "longitude": -80.8073422,
       "officialUrl": null
     },
     {
@@ -41917,25 +41993,6 @@
       },
       "latitude": null,
       "longitude": null,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-2060017140",
-      "name": "ICHIBAN SUSHI & HIBACHI BUFFET",
-      "address": "3302 Queen City Dr, Charlotte, NC 28208",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-12",
-        "score": 97.5,
-        "grade": "A",
-        "gradeDate": "2026-08-12",
-        "violations": []
-      },
-      "latitude": 35.2405313,
-      "longitude": -80.919687,
       "officialUrl": null
     },
     {
@@ -51781,25 +51838,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600111484",
-      "name": "NADC BURGER CHARLOTTE",
-      "address": "320 S Tryon St\u00a0Ste 110, Charlotte, NC 28202",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-07-07",
-        "score": 97.0,
-        "grade": "A",
-        "gradeDate": "2026-07-07",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060018700",
       "name": "NOTHING BUT NOODLES",
       "address": "12740 S Tryon St\u00a0Unit 100, Charlotte, NC 28273",
@@ -52994,25 +53032,6 @@
       },
       "latitude": 35.1742394,
       "longitude": -80.8496502,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-20600111662",
-      "name": "PALM BERRIES QUAIL CORNERS",
-      "address": "8428 Park Rd, Charlotte, NC 28210",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-06-29",
-        "score": 97.5,
-        "grade": "A",
-        "gradeDate": "2026-06-29",
-        "violations": []
-      },
-      "latitude": 35.1173588,
-      "longitude": -80.8570081,
       "officialUrl": null
     },
     {
@@ -54897,25 +54916,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600111519",
-      "name": "QUICKLY",
-      "address": "10039 University City Bv\u00a0Unit L, Charlotte, NC 28262",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-04-01",
-        "score": 94.0,
-        "grade": "A",
-        "gradeDate": "2026-04-01",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-20600111025",
       "name": "TOUS LES JOURS",
       "address": "2041 South Bv, Charlotte, NC 28203",
@@ -55154,25 +55154,6 @@
       "latestInspection": {
         "inspectionDate": "2026-03-18",
         "score": 98.5,
-        "grade": "A",
-        "gradeDate": "2026-03-18",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-20600111040",
-      "name": "MAMAKA BOWLS",
-      "address": "200 W Tremont Av\u00a0Ste 102, Charlotte, NC 28203",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-03-18",
-        "score": 95.5,
         "grade": "A",
         "gradeDate": "2026-03-18",
         "violations": []
@@ -55464,25 +55445,6 @@
       },
       "latitude": 35.24953,
       "longitude": -80.869899,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-20600110452",
-      "name": "WATERBEAN COFFEE QUAIL CORNERS",
-      "address": "8428 Park Rd, Charlotte, NC 28210",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-02-06",
-        "score": 96.5,
-        "grade": "A",
-        "gradeDate": "2026-02-06",
-        "violations": []
-      },
-      "latitude": 35.1173588,
-      "longitude": -80.8570081,
       "officialUrl": null
     },
     {
@@ -56569,5 +56531,5 @@
       "officialUrl": null
     }
   ],
-  "geocodedAt": "2026-12-16T19:01:40.805629+00:00"
+  "geocodedAt": "2026-12-17T15:12:40.646956+00:00"
 }
