@@ -1,10 +1,29 @@
 {
-  "fetchedAt": "2026-12-19T14:11:10.622100+00:00",
+  "fetchedAt": "2026-12-20T14:27:36.286930+00:00",
   "source": "public.cdpehs.com (NC state Environmental Health)",
   "jurisdiction": "us-nc-mecklenburg",
   "description": "Restaurant inspections from Mecklenburg County, NC.",
   "count": 2976,
   "restaurants": [
+    {
+      "id": "us-mck-20600110957",
+      "name": "TRIMURTI TEMPLE DEVASTHANAM",
+      "address": "6441 Beatties Ford Rd, Charlotte, NC 28216",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-19",
+        "score": 99.5,
+        "grade": "A",
+        "gradeDate": "2026-12-19",
+        "violations": []
+      },
+      "latitude": 35.3222013,
+      "longitude": -80.8658871,
+      "officialUrl": null
+    },
     {
       "id": "us-mck-2060012942",
       "name": "BOJANGLES' #551",
@@ -54878,25 +54897,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600110957",
-      "name": "TRIMURTI TEMPLE DEVASTHANAM",
-      "address": "6441 Beatties Ford Rd, Charlotte, NC 28216",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-04-11",
-        "score": 99.0,
-        "grade": "A",
-        "gradeDate": "2026-04-11",
-        "violations": []
-      },
-      "latitude": 35.3222013,
-      "longitude": -80.8658871,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060019132",
       "name": "STARBUCKS COFFEE COMPANY #50494",
       "address": "6925 University City Bv\u00a0Suite 400, Charlotte, NC 28262",
@@ -56550,5 +56550,5 @@
       "officialUrl": null
     }
   ],
-  "geocodedAt": "2026-12-19T14:11:17.932303+00:00"
+  "geocodedAt": "2026-12-20T14:27:43.286775+00:00"
 }
