@@ -1,10 +1,124 @@
 {
-  "fetchedAt": "2026-12-29T16:35:18.478232+00:00",
+  "fetchedAt": "2026-12-30T16:21:44.554385+00:00",
   "source": "public.cdpehs.com (NC state Environmental Health)",
   "jurisdiction": "us-nc-mecklenburg",
   "description": "Restaurant inspections from Mecklenburg County, NC.",
-  "count": 2975,
+  "count": 2976,
   "restaurants": [
+    {
+      "id": "us-mck-2060019269",
+      "name": "RESIDENCE INN",
+      "address": "220 E Trade St, Charlotte, NC 28202",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-30",
+        "score": 97.0,
+        "grade": "A",
+        "gradeDate": "2026-12-30",
+        "violations": []
+      },
+      "latitude": 35.2251738,
+      "longitude": -80.8415883,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600110032",
+      "name": "ARBY'S #8798",
+      "address": "5226 E Independence Bv, Charlotte, NC 28212",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-29",
+        "score": 96.5,
+        "grade": "A",
+        "gradeDate": "2026-12-29",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060018868",
+      "name": "ARBYS #8573",
+      "address": "18240 Statesville Rd, Cornelius, NC 28031",
+      "city": "Cornelius",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-29",
+        "score": 99.5,
+        "grade": "A",
+        "gradeDate": "2026-12-29",
+        "violations": []
+      },
+      "latitude": 35.4622894,
+      "longitude": -80.8701117,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600111205",
+      "name": "CARIBOU COFFEE #1532",
+      "address": "8908 Lindholm Dr\u00a0Ste C, Huntersville, NC 28078",
+      "city": "Huntersville",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-29",
+        "score": 97.0,
+        "grade": "A",
+        "gradeDate": "2026-12-29",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600111809",
+      "name": "CHIPOTLE MEXICAN GRILL #5736",
+      "address": "20205 W Catawba Av\u00a0Ste A, Cornelius, NC 28031",
+      "city": "Cornelius",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-29",
+        "score": 98.0,
+        "grade": "A",
+        "gradeDate": "2026-12-29",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060015156",
+      "name": "EL TROPICO RESTAURANT",
+      "address": "4335 N Tryon St, Charlotte, NC 28213",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-29",
+        "score": 96.0,
+        "grade": "A",
+        "gradeDate": "2026-12-29",
+        "violations": []
+      },
+      "latitude": 35.2590575,
+      "longitude": -80.7934263,
+      "officialUrl": null
+    },
     {
       "id": "us-mck-20600110129",
       "name": "MCDONALDS #11604 ARBORETUM",
@@ -22,6 +136,177 @@
       },
       "latitude": 35.0979036,
       "longitude": -80.7834212,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060019596",
+      "name": "MIDDLE JAMES BREWING COMPANY",
+      "address": "400 N Polk St\u00a0Unit B, Pineville, NC 28134",
+      "city": "Pineville",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-29",
+        "score": 97.5,
+        "grade": "A",
+        "gradeDate": "2026-12-29",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600111811",
+      "name": "NANA MORRISONS SOUL FOOD",
+      "address": "9810 Gilead Rd\u00a0Ste A-105, Huntersville, NC 28078",
+      "city": "Huntersville",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-29",
+        "score": 98.0,
+        "grade": "A",
+        "gradeDate": "2026-12-29",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600111547",
+      "name": "POTBELLY SANDWICH SHOP # 634",
+      "address": "1055 Metropolitan Av\u00a0Ste 140, Charlotte, NC 28204",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-29",
+        "score": 98.0,
+        "grade": "A",
+        "gradeDate": "2026-12-29",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060013459",
+      "name": "SAMS CLUB #6540 BAKERY/CAFE",
+      "address": "8909 J W Clay Bv, Charlotte, NC 28262",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-29",
+        "score": 98.0,
+        "grade": "A",
+        "gradeDate": "2026-12-29",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600110086",
+      "name": "SOPHIES KITCHEN",
+      "address": "2005 East Arbors Dr, Charlotte, NC 28262",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-29",
+        "score": 98.0,
+        "grade": "A",
+        "gradeDate": "2026-12-29",
+        "violations": []
+      },
+      "latitude": 35.336833,
+      "longitude": -80.755956,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600110456",
+      "name": "STARBUCKS DE CONNECTOR",
+      "address": "5501 Josh Birmingham Py\u00a0D/E Connector, Charlotte, NC 28208",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-29",
+        "score": 98.5,
+        "grade": "A",
+        "gradeDate": "2026-12-29",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600111517",
+      "name": "SUFFOLK PUNCH BIRKDALE",
+      "address": "16912 Birkdale Commons Py, Huntersville, NC 28078",
+      "city": "Huntersville",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-29",
+        "score": 97.5,
+        "grade": "A",
+        "gradeDate": "2026-12-29",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-20600110861",
+      "name": "SUMAQ COFFEE",
+      "address": "6259 South Bv, Charlotte, NC 28217",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-29",
+        "score": 93.5,
+        "grade": "A",
+        "gradeDate": "2026-12-29",
+        "violations": []
+      },
+      "latitude": null,
+      "longitude": null,
+      "officialUrl": null
+    },
+    {
+      "id": "us-mck-2060018678",
+      "name": "TACO BELL #032747",
+      "address": "3612 N Sharon Amity Rd, Charlotte, NC 28205",
+      "city": "Charlotte",
+      "country": "US",
+      "region": "Charlotte",
+      "cuisine": "1 - Restaurant",
+      "latestInspection": {
+        "inspectionDate": "2026-12-29",
+        "score": 96.5,
+        "grade": "A",
+        "gradeDate": "2026-12-29",
+        "violations": []
+      },
+      "latitude": 35.2088031,
+      "longitude": -80.7570692,
       "officialUrl": null
     },
     {
@@ -37987,25 +38272,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060019596",
-      "name": "MIDDLE JAMES BREWING COMPANY",
-      "address": "400 N Polk St\u00a0Unit B, Pineville, NC 28134",
-      "city": "Pineville",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-08-31",
-        "score": 98.5,
-        "grade": "A",
-        "gradeDate": "2026-08-31",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060010010",
       "name": "OPEN KITCHEN",
       "address": "1318 W Morehead St, Charlotte, NC 28208",
@@ -47848,25 +48114,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600111683",
-      "name": "LOVE IN ACTION CAFE VEGAN BISTRO",
-      "address": "7200 Albemarle Rd\u00a0Suite M, Charlotte, NC 28227",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-07-24",
-        "score": 99.0,
-        "grade": "A",
-        "gradeDate": "2026-07-24",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-20600111424",
       "name": "MAR Y TIERRA RESTAURANT #2",
       "address": "801 Westinghouse Bv, Charlotte, NC 28273",
@@ -48817,25 +49064,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060018678",
-      "name": "TACO BELL #032747",
-      "address": "3612 N Sharon Amity Rd, Charlotte, NC 28205",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-07-22",
-        "score": 98.0,
-        "grade": "A",
-        "gradeDate": "2026-07-22",
-        "violations": []
-      },
-      "latitude": 35.2088031,
-      "longitude": -80.7570692,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060015361",
       "name": "TAXCO MEXICAN GRILL",
       "address": "9719 Sam Furr Rd, Huntersville, NC 28078",
@@ -49384,25 +49612,6 @@
       },
       "latitude": 35.2126249,
       "longitude": -80.7719082,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-20600110086",
-      "name": "SOPHIES KITCHEN",
-      "address": "2005 East Arbors Dr, Charlotte, NC 28262",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-07-20",
-        "score": 97.0,
-        "grade": "A",
-        "gradeDate": "2026-07-20",
-        "violations": []
-      },
-      "latitude": 35.336833,
-      "longitude": -80.755956,
       "officialUrl": null
     },
     {
@@ -53263,25 +53472,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-2060015156",
-      "name": "EL TROPICO RESTAURANT",
-      "address": "4335 N Tryon St, Charlotte, NC 28213",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-07-01",
-        "score": 94.0,
-        "grade": "A",
-        "gradeDate": "2026-07-01",
-        "violations": []
-      },
-      "latitude": 35.2590575,
-      "longitude": -80.7934263,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060017709",
       "name": "HARRIS TEETER #11 STARBUCKS",
       "address": "15007 John J Delaney Dr, Charlotte, NC 28277",
@@ -53491,25 +53681,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600111205",
-      "name": "CARIBOU COFFEE #1532",
-      "address": "8908 Lindholm Dr\u00a0Ste C, Huntersville, NC 28078",
-      "city": "Huntersville",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-06-30",
-        "score": 98.5,
-        "grade": "A",
-        "gradeDate": "2026-06-30",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-20600110170",
       "name": "FAIRFIELD INN & SUITES UNIVERSITY",
       "address": "535 Collins-Aikman Dr, Charlotte, NC 28262",
@@ -53558,44 +53729,6 @@
       "latestInspection": {
         "inspectionDate": "2026-06-30",
         "score": 97.0,
-        "grade": "A",
-        "gradeDate": "2026-06-30",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-2060019269",
-      "name": "RESIDENCE INN",
-      "address": "220 E Trade St, Charlotte, NC 28202",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-06-30",
-        "score": 96.0,
-        "grade": "A",
-        "gradeDate": "2026-06-30",
-        "violations": []
-      },
-      "latitude": 35.2251738,
-      "longitude": -80.8415883,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-2060013459",
-      "name": "SAMS CLUB #6540 BAKERY/CAFE",
-      "address": "8909 J W Clay Bv, Charlotte, NC 28262",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-06-30",
-        "score": 98.5,
         "grade": "A",
         "gradeDate": "2026-06-30",
         "violations": []
@@ -53925,25 +54058,6 @@
       },
       "latitude": null,
       "longitude": null,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-2060018868",
-      "name": "ARBYS #8573",
-      "address": "18240 Statesville Rd, Cornelius, NC 28031",
-      "city": "Cornelius",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-06-22",
-        "score": 97.0,
-        "grade": "A",
-        "gradeDate": "2026-06-22",
-        "violations": []
-      },
-      "latitude": 35.4622894,
-      "longitude": -80.8701117,
       "officialUrl": null
     },
     {
@@ -54555,25 +54669,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600110456",
-      "name": "STARBUCKS DE CONNECTOR",
-      "address": "5501 Josh Birmingham Py\u00a0D/E Connector, Charlotte, NC 28208",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-05-15",
-        "score": 97.0,
-        "grade": "A",
-        "gradeDate": "2026-05-15",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-20600110810",
       "name": "IRIE NATION",
       "address": "440 E Mcculough Dr\u00a0Suite A-126, Charlotte, NC 28262",
@@ -54954,25 +55049,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600110861",
-      "name": "SUMAQ COFFEE",
-      "address": "6259 South Bv, Charlotte, NC 28217",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-04-15",
-        "score": 94.5,
-        "grade": "A",
-        "gradeDate": "2026-04-15",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-2060019132",
       "name": "STARBUCKS COFFEE COMPANY #50494",
       "address": "6925 University City Bv\u00a0Suite 400, Charlotte, NC 28262",
@@ -55277,25 +55353,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600110032",
-      "name": "ARBY'S #8798",
-      "address": "5226 E Independence Bv, Charlotte, NC 28212",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-03-10",
-        "score": 96.0,
-        "grade": "A",
-        "gradeDate": "2026-03-10",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-20600110100",
       "name": "KUNG FU TEA UNIVERSITY",
       "address": "9605 N Tryon St\u00a0Ste Y, Charlotte, NC 28262",
@@ -55562,25 +55619,6 @@
       "officialUrl": null
     },
     {
-      "id": "us-mck-20600111547",
-      "name": "POTBELLY SANDWICH SHOP # 634",
-      "address": "1055 Metropolitan Av\u00a0Ste 140, Charlotte, NC 28204",
-      "city": "Charlotte",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-02-04",
-        "score": 96.0,
-        "grade": "A",
-        "gradeDate": "2026-02-04",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
-      "officialUrl": null
-    },
-    {
       "id": "us-mck-20600111385",
       "name": "KOS BAR",
       "address": "8829 E Wt Harris Bv\u00a0Ste 110, Charlotte, NC 28227",
@@ -55654,25 +55692,6 @@
       },
       "latitude": 35.4761592,
       "longitude": -80.8902086,
-      "officialUrl": null
-    },
-    {
-      "id": "us-mck-20600111517",
-      "name": "SUFFOLK PUNCH BIRKDALE",
-      "address": "16912 Birkdale Commons Py, Huntersville, NC 28078",
-      "city": "Huntersville",
-      "country": "US",
-      "region": "Charlotte",
-      "cuisine": "1 - Restaurant",
-      "latestInspection": {
-        "inspectionDate": "2026-01-07",
-        "score": 99.5,
-        "grade": "A",
-        "gradeDate": "2026-01-07",
-        "violations": []
-      },
-      "latitude": null,
-      "longitude": null,
       "officialUrl": null
     },
     {
@@ -56531,5 +56550,5 @@
       "officialUrl": null
     }
   ],
-  "geocodedAt": "2026-12-29T16:35:23.844832+00:00"
+  "geocodedAt": "2026-12-30T16:21:51.729404+00:00"
 }
